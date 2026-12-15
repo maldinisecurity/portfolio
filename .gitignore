@@ -1,1 +1,5 @@
 .DS_Store
+
+# Keep personal CVs out of the published portfolio.
+.private-cvs/
+*.docx
