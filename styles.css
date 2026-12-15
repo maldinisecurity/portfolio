@@ -921,3 +921,24 @@ section[id], main { scroll-margin-top: 100px; }
   .evidence-grid > div { padding: 1.3rem .5rem; }
   .evidence-grid > div + div { border-left: 0; border-top: 1px solid var(--line); }
 }
+
+/* Technical case studies */
+.case-page { padding-block: 4rem; }
+.case-page > .section-heading { max-width: 850px; }
+.case-page h1 { color: var(--ink); font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; letter-spacing: -.05em; margin: 0 0 1.5rem; }
+.case-navigation { display: flex; flex-wrap: wrap; gap: .8rem; margin: 2rem 0 3rem; }
+.technical-case { padding: clamp(1.25rem, 4vw, 3rem); margin-bottom: 2rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); scroll-margin-top: 110px; }
+.technical-case h2 { color: var(--ink); font-size: clamp(1.7rem, 3vw, 2.4rem); letter-spacing: -.03em; margin: .5rem 0 1rem; }
+.technical-case h3 { color: var(--ink); font-size: 1rem; margin: 1.8rem 0 .75rem; }
+.technical-case p, .technical-case li { font-size: .94rem; line-height: 1.85; }
+.case-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+.case-columns ul { padding-left: 1.2rem; }
+.case-table-wrap { overflow-x: auto; }
+.case-table { width: 100%; border-collapse: collapse; font-size: .85rem; line-height: 1.7; }
+.case-table th, .case-table td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 1rem .7rem; }
+.case-table th { color: var(--ink); }
+.case-boundary { border-left: 2px solid var(--blue); padding: .7rem 1rem; background: #58e6cd08; }
+.architecture-flow { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; padding: 1.5rem 0; font: .8rem 'IBM Plex Mono', monospace; color: var(--blue); }
+.architecture-flow span { border: 1px solid var(--line); padding: 1rem; border-radius: 4px; }
+@media(max-width:680px) { .case-columns { grid-template-columns: 1fr; gap: 0; } .case-page { padding-block: 3rem; } }
+@media print { .site-header, .site-footer, .case-navigation, .skip-link { display: none; } :root { --page: white; --surface: white; --ink: black; --text: #222; --muted: #444; --blue: #165448; --line: #bbb; color-scheme: light; } .technical-case { break-inside: auto; } .case-page { padding: 0; } }
