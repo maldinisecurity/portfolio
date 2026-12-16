@@ -937,7 +937,6 @@ section[id], main { scroll-margin-top: 100px; }
 .case-table { width: 100%; border-collapse: collapse; font-size: .85rem; line-height: 1.7; }
 .case-table th, .case-table td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 1rem .7rem; }
 .case-table th { color: var(--ink); }
-.case-boundary { border-left: 2px solid var(--blue); padding: .7rem 1rem; background: #58e6cd08; }
 .architecture-flow { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; padding: 1.5rem 0; font: .8rem 'IBM Plex Mono', monospace; color: var(--blue); }
 .architecture-flow span { border: 1px solid var(--line); padding: 1rem; border-radius: 4px; }
 @media(max-width:680px) { .case-columns { grid-template-columns: 1fr; gap: 0; } .case-page { padding-block: 3rem; } }
