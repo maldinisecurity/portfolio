@@ -28,8 +28,15 @@ if (!motionPreference.matches && 'IntersectionObserver' in window) {
       observer.unobserve(entry.target);
     });
   }, { threshold: 0.08 });
-  document.querySelectorAll('.section-heading, .info-card, .security-project-card, .education-card, .project-showcase, .contact-panel').forEach((element) => {
+  document.querySelectorAll('.section-heading, .info-card, .security-project-card, .education-card, .project-showcase, .contact-panel, .about-copy, .role-card, .lab-copy, .lab-inventory > div, .evidence-grid > div, .technical-case').forEach((element) => {
+    const siblings = Array.from(element.parentElement.children);
+    const position = siblings.indexOf(element);
+    element.style.setProperty('--reveal-delay', `${Math.min(position, 3) * 80}ms`);
     element.classList.add('reveal-pending');
+    element.addEventListener('focusin', () => {
+      element.classList.remove('reveal-pending');
+      revealObserver.unobserve(element);
+    }, { once: true });
     revealObserver.observe(element);
   });
   motionPreference.addEventListener('change', () => {
